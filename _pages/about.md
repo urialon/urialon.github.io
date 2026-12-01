@@ -48,7 +48,7 @@ feature_row3:
 
 ---
 
-I am a Staff Research Scientist at Google DeepMind.
+I am a Senior Staff Research Scientist at Google DeepMind.
 
 Prior to that, I was a postdoctoral researcher at the Language Technologies Institute (LTI) of Carnegie Mellon University, working with [Prof. Graham Neubig](https://www.phontron.com/){:target="_blank"} and a [Rothschild Fellow](https://issuu.com/dleventer/docs/fellows-2021_booklet_corr-4/12){:target="_blank"}.
 <!-- My research interests are broad and include programming language processing (PLP), natural language processing (NLP) and deep learning in general. -->
@@ -62,7 +62,7 @@ Between June-September of 2018, I interned at Google New-York, researching neura
 
 In addition, I hold a B.A. in Humanities.
 
-I am happily married to Lee and father of Gur (_November 2023:_) and Gali 🙂
+I am happily married to Lee and father of Gur and Gali 🙂
 
 ### News
 * **_May 2024_** - [In-Context Principle Learning from Mistakes](#leap) was accepted to ICML'2024! 
